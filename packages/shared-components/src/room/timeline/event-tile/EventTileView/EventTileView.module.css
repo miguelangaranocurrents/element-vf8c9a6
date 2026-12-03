@@ -125,6 +125,11 @@
     text-align: start;
 }
 
+/* The edit composer's autocomplete pops out above the composer, so it must not be clipped. */
+.root.stateEditing .slotBody > * {
+    overflow: visible;
+}
+
 .slotAvatar {
     cursor: pointer;
     user-select: none;

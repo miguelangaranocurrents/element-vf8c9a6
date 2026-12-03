@@ -296,6 +296,10 @@ $left-gutter: 64px;
 }
 
 .mx_EventTile_body {
+    /* Allow the body to shrink inside the flex "annotated" wrapper (e.g. next to the "(edited)" marker),
+       so that wide code blocks scroll instead of stretching the whole tile. */
+    min-width: 0;
+
     pre {
         border: 1px solid transparent;
 
